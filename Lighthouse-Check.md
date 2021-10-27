@@ -1,6 +1,6 @@
 
 #Lighthouse check before
-![Lighthouse check before](../../assets/a11y-before.png)
+![Lighthouse check before](../assets/a11y-before.png)
 
 
 # Lighthouse check after
