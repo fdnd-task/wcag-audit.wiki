@@ -42,7 +42,7 @@ Lighthouse is een geautomatiseerde test, die je in een Chrome (of op Chromium ge
 - Open de Devtools en klik naar Lighthouse.
 - Selecteer alleen _Accessibility_ en zorg dat _Clear storage_ aan staat en _Throttling_ op _default_. 
 
-<img width="1502" alt="" src="https://github.com/user-attachments/assets/e37cb505-3617-4944-81bd-1c81c48418cf" />
+<img width="600" alt="" src="https://github.com/user-attachments/assets/e37cb505-3617-4944-81bd-1c81c48418cf" />
 
 - Run de test, maak een screenshot van de score en zet deze in de Wiki.
 - Bekijk het Lighthouse Accessibility rapport en documenteer van de test de problemen en de goede uitkomsten (“Passed audits”) die je opvallen in de Wiki.
