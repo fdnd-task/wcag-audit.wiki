@@ -1,8 +1,8 @@
 # WCAG audit
 
-Doe een WCAG audit op een bestaande website uit je eigen omgeving en rapporteer daarover.
+Opdracht: Doe een WCAG audit op een bestaande website uit je eigen omgeving en rapporteer daarover.
 
-In de workshop S03W1-02-WCAG-audit wordt behandeld hoe je een WCAG audit kan uitvoeren.
+In de workshop WCAG audit in sprint 3 wordt behandeld hoe je een WCAG audit kan uitvoeren.
 
 
 ## Doel van deze opdracht
